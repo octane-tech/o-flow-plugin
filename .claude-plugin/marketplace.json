@@ -1,0 +1,17 @@
+{
+  "name": "o-flow",
+  "owner": {
+    "name": "Octane",
+    "url": "https://oflow.octane-tech.io"
+  },
+  "metadata": {
+    "description": "The O-Flow plugin for Claude: the O-Flow issue tracker and O-Docs pages."
+  },
+  "plugins": [
+    {
+      "name": "o-flow",
+      "source": "./plugins/o-flow",
+      "description": "O-Flow issue tracker and O-Docs pages in Claude: find, create and update issues, comment, and read or write pages with your own O-Flow account."
+    }
+  ]
+}

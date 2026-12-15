@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "o-flow": {
+      "type": "http",
+      "url": "https://oflow.octane-tech.io/mcp"
+    }
+  }
+}
