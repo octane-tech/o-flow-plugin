@@ -1,9 +1,21 @@
 {
   "name": "o-flow",
+  "displayName": "O-Flow",
   "version": "0.1.0",
   "description": "O-Flow issue tracker and O-Docs pages in Claude: find, create and update issues, comment, and read or write pages with your own O-Flow account.",
-  "author": { "name": "Octane", "url": "https://oflow.octane-tech.io" },
+  "author": {
+    "name": "Octane",
+    "url": "https://oflow.octane-tech.io"
+  },
   "homepage": "https://oflow.octane-tech.io",
   "license": "MIT",
-  "keywords": ["o-flow", "o-docs", "issues", "issue-tracker", "project-management", "docs"]
+  "keywords": [
+    "o-flow",
+    "o-docs",
+    "issues",
+    "issue-tracker",
+    "project-management",
+    "docs"
+  ],
+  "repository": "https://github.com/octane-tech/o-flow-plugin"
 }
